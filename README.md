@@ -1,0 +1,1 @@
+# mongodb-django-ai-assitant-full-code
