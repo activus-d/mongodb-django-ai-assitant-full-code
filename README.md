@@ -1,6 +1,6 @@
 # Add an AI Assistant to Django With MongoDB Agent Engine
 
-This repository contains the completed Django app and Ivy agent for the DataCamp tutorial. Ivy answers support questions for Juniper & Pine, a fictional home-goods store. Django saves chats and help articles in MongoDB Atlas. Ivy runs on MongoDB Agent Engine and searches the help articles before she answers questions about the store.
+This repository contains the completed Django app and Ivy agent for the DataCamp tutorial *Add an AI Assistant to Django With MongoDB Agent Engine*. Ivy answers support questions for Juniper & Pine, a fictional home-goods store. Django saves chats and help articles in MongoDB Atlas. Ivy runs on MongoDB Agent Engine and searches the help articles before she answers questions about the store.
 
 | Folder | What it contains |
 | --- | --- |
@@ -120,6 +120,8 @@ python manage.py runserver --insecure
 Open the [Django chat page](http://127.0.0.1:8000/) and ask “Can I return a candle I've already lit?” Ivy should explain that a lit candle can be returned only if it arrived damaged. Refresh the page to check that Django saved the messages. Select **New chat** to start a separate conversation.
 
 To see an answer change, ask about gift wrapping and check that Ivy quotes $4 per order. In the [Django admin](http://127.0.0.1:8000/admin/), open **Help articles**, then edit **Gift wrapping** and change the price to $6. Start a new chat and ask again. If Ivy still quotes $4, wait for MongoDB Search to index the edit and retry in a new chat.
+
+Start a new chat and ask “Do you offer a student discount?” Ivy should say she doesn't have that information. In the Django admin, go to **Help articles** and select **Add help article**. Enter `Student discounts` as the title and `Students get 10 percent off any order.` as the body. Save the article and wait for MongoDB Search to index it. Ask the same question in a new chat and check that Ivy quotes 10 percent off.
 
 ## Clean Up
 
