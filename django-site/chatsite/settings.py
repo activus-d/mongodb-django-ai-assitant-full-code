@@ -87,7 +87,7 @@ DATABASES = {
         "HOST": os.environ["MONGODB_URI"],
         "NAME": "chatsite",
         "OPTIONS": {
-            "appname": "devrel-tutorial-python-django-agentengine-content",
+            "appname": "devrel-tutorial-python-django-agentengine-repo",
         },
     },
 }

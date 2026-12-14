@@ -25,7 +25,7 @@ def _articles():
     if _client is None:
         _client = MongoClient(
             os.environ["MONGODB_URI"],
-            appname="devrel-tutorial-python-django-agentengine-content",
+            appname="devrel-tutorial-python-django-agentengine-repo",
             serverSelectionTimeoutMS=5000,
         )
     return _client[DATABASE_NAME][COLLECTION_NAME]
